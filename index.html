@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Suhani Chokshi | Portfolio</title>
+<meta name="description" content="Portfolio of Suhani Chokshi, Finance and Business Analytics student at Rutgers Business School.">
+<style>
+  :root { --ink: #1d2b2a; --muted: #536462; --accent: #0f6b5c; --tint: #e3efeb; --line: #cfdcd8; --bg: #fbfdfc; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  nav { border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 16px; padding-bottom: 16px; }
+  nav a { text-decoration: none; font-weight: 600; margin-left: 20px; }
+  nav a:first-child { margin-left: 0; }
+  nav a:hover { text-decoration: underline; }
+  header { background: var(--accent); color: #fff; padding: 72px 0; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; margin: 0; }
+  h1 { font-size: clamp(2.4rem, 7vw, 3.8rem); }
+  header p { font-size: clamp(1.15rem, 2.6vw, 1.4rem); max-width: 38em; margin: 20px 0 0; }
+  section { padding: 56px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  h2 { font-size: 1.9rem; margin-bottom: 28px; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
+  h3 { font-size: 1.2rem; }
+  ul { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  li { background: var(--tint); padding: 4px 12px; border-radius: 4px; font-size: .95rem; }
+  article { padding: 24px 0; border-top: 1px solid var(--line); }
+  article:first-of-type { border-top: 0; padding-top: 0; }
+  article p { margin: 8px 0 0; max-width: 42em; }
+  .meta { color: var(--muted); font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <strong>Suhani Chokshi</strong>
+    <div><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="https://www.linkedin.com/in/suhani-chokshi">LinkedIn</a></div>
+  </div>
+</nav>
+
+
+<header>
+  <div class="wrap">
+    <h1>Suhani Chokshi</h1>
+    <p>I am a Finance and Business Analytics student at Rutgers Business School who uses data, automation, and AI tools to help business and IT teams make better decisions.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>Data and programming</h3>
+        <ul><li>SQL</li><li>Python</li><li>Power BI</li><li>Relational database design</li></ul>
+      </div>
+      <div>
+        <h3>Business technology</h3>
+        <ul><li>Microsoft Copilot Studio</li><li>SharePoint</li><li>IT sourcing</li><li>Software evaluation</li></ul>
+      </div>
+      <div>
+        <h3>Finance and leadership</h3>
+        <ul><li>Corporate finance</li><li>Investment analysis</li><li>Capital budgeting</li><li>Team recruitment</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article>
+      <h3>AI agents and SharePoint sites for IT sourcing</h3>
+      <p class="meta">Panasonic, IT Procurement Intern | Copilot Studio, SharePoint</p>
+      <p>Built SharePoint sites and AI agents in Microsoft Copilot Studio to support the IT sourcing team.</p>
+
+      <p><a href="https://www.microsoft.com/en-us/copilot/products/copilot-studio">About Copilot Studio</a></p>
+    </article>
+
+    <article>
+      <h3>Endpoint management platform evaluation</h3>
+      <p class="meta">Samtek, IT Security Analyst Intern | Software evaluation, documentation</p>
+      <p>Compared endpoint management platforms feature by feature and helped write playbooks for a pilot migration.</p>
+    </article>
+
+    <article>
+      <h3>Recruitment for Road to Silicon Valley</h3>
+      <p class="meta">Rutgers program, VP of Recruitment | Leadership, process management</p>
+      <p>Led full-cycle recruitment for a 100+ member program, managing 200+ applications and 75+ interviews to select 25 candidates per cycle.</p>
+    </article>
+
+    <article>
+      <h3>Relational database design in SQL</h3>
+      <p class="meta">Rutgers Business School coursework | SQL, ER modeling</p>
+      <p>Modeled business data with entity relationship diagrams and wrote SQL queries to answer questions from it.</p>
+
+    </article>
+
+    <article>
+      <h3>Personal portfolio website</h3>
+      <p class="meta">Rutgers coursework | GitHub, GitHub Pages</p>
+      <p>Published this responsive one-page site from a public GitHub repository using GitHub Pages.</p>
+      <p><a id="repo" href="https://github.com/">View the code on GitHub</a></p>
+    </article>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Suhani Chokshi, Rutgers Business School, Class of 2028
+    | <a href="https://www.linkedin.com/in/suhani-chokshi">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+  // Point the code link at the repository this page is published from
+  var host = location.hostname;
+  if (host.endsWith(".github.io")) {
+    var repo = location.pathname.split("/")[1];
+    if (!repo || repo.endsWith(".html")) repo = host;
+    document.getElementById("repo").href = "https://github.com/" + host.split(".")[0] + "/" + repo;
+  }
+</script>
+
+</body>
+</html>
